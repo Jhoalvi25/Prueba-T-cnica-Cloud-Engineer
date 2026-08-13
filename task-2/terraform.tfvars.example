@@ -1,0 +1,9 @@
+bucket_name         = "sentiment-analysis-app-data"
+environment         = "Production"
+project_name        = "sentiment-analysis-app"
+data_classification = "PII"
+owner               = "business-unit-engagement"
+
+# Bonus opcional (resource policy por rango IP). Descomentar para habilitar:
+# create_bucket_policy = true
+# allowed_ip_cidrs     = ["203.0.113.0/24", "198.51.100.0/24"]
